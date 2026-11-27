@@ -1,0 +1,5 @@
+--2026-11-17 12:19:42--  https://update.code.visualstudio.com/commit:2a59476c9bfcb90b3ddc372c36762471b7dfad1c/server-linux-x64/stable
+Resolving update.code.visualstudio.com (update.code.visualstudio.com)... 150.171.110.81, 2603:1061:14:150::1
+Connecting to update.code.visualstudio.com (update.code.visualstudio.com)|150.171.110.81|:443... connected.
+OpenSSL: error:0A000126:SSL routines::unexpected eof while reading
+Unable to establish SSL connection.
